@@ -1,0 +1,272 @@
+/* Skupina BTINOX + BTS — sledi obstoječemu slogu BTINOX
+   (Rubik, #0033E7, svetlo ozadje #f2f1f8, okrogli gumbi »+«, tanka ločilna črta). */
+
+/* ---------- razdelek na domači strani ---------- */
+.skupina { background: #fff; padding: 5vw 0 4vw; scroll-margin-top: 80px; }
+.skupina-uvod { padding: 0 15vw 3vw; }
+.skupina-tag { font-size: clamp(11px, .75vw, 40px); font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #0033E7; padding-bottom: 1vw; }
+.skupina-uvod h2 { font-size: clamp(22px, 3vw, 140px); font-weight: 800; padding-bottom: 1.5vw; }
+.skupina-uvod p:not(.skupina-tag) { font-size: clamp(12px, 1vw, 120px); line-height: 1.7; font-weight: 100; color: #000; max-width: 62em; padding-bottom: .8vw; }
+.skupina-naslov { font-size: clamp(16px, 2vw, 120px); font-weight: 700; padding: 0 15vw 2vw; }
+
+.skupina-stolpci { display: flex; justify-content: space-evenly; align-items: stretch; background: #f2f1f8; padding: 3vw 0 3.5vw; }
+.skupina-stolpci .crta { height: auto; align-self: stretch; }
+.skupina-stolpec { width: 50%; padding: 1vw 5vw 0; display: flex; flex-direction: column; }
+.skupina-logo { height: clamp(28px, 2.6vw, 120px); width: auto; align-self: flex-start; margin: 0 0 1.5vw 2vw; }
+.skupina-logo--bts { height: clamp(40px, 3.6vw, 170px); }
+.skupina-stolpec h3 { font-size: clamp(14px, 1.6vw, 100px); font-weight: 800; padding: 0 0 1.5vw 2vw; }
+.skupina-list { list-style: none; padding: 0 2vw; margin-bottom: auto; }
+.skupina-list li { border-top: 1px solid #dcdbe6; }
+.skupina-list li:last-child { border-bottom: 1px solid #dcdbe6; }
+.skupina-list__row { display: flex; align-items: center; gap: 1vw; padding: .8vw 0; font-size: clamp(12px, 1vw, 100px); font-weight: 300; color: #000; text-decoration: none; transition: color .3s; }
+a.skupina-list__row:hover { color: #0033E7; }
+.skupina-list li { display: block; }
+.skupina-list__dot { flex: none; width: clamp(18px, 1.4vw, 60px); height: clamp(18px, 1.4vw, 60px); border-radius: 50%; background: #fff; color: #0033E7; font-weight: 600; font-size: clamp(11px, .8vw, 40px); display: grid; place-items: center; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.skupina-stolpec .gumb { padding-top: 2vw; }
+.skupina-stolpec .gumb button { cursor: pointer; }
+
+@media (max-width: 760px) {
+  .skupina { padding: 12vw 0 8vw; }
+  .skupina-uvod, .skupina-naslov { padding-left: 7vw; padding-right: 7vw; }
+  .skupina-uvod p:not(.skupina-tag) { padding-bottom: 3vw; }
+  .skupina-stolpci { flex-direction: column; padding: 6vw 0; }
+  .skupina-stolpci .crta { width: 86%; height: 1px; margin: 6vw auto; }
+  .skupina-stolpec { width: 100%; padding: 0 7vw; }
+  .skupina-logo { margin-left: 0; margin-bottom: 4vw; }
+  .skupina-stolpec h3 { padding-left: 0; padding-bottom: 3vw; }
+  .skupina-list { padding: 0; }
+  .skupina-list__row { padding: 3vw 0; gap: 3vw; }
+  .skupina-stolpec .gumb { padding-left: 0; padding-top: 5vw; }
+}
+
+/* ---------- pas v nogi (vse strani) ---------- */
+.skupina-noga { background: #f2f1f8; margin-top: 2vw; }
+.skupina-noga__in { display: flex; align-items: center; gap: 2vw; padding: 1.2vw 15vw; text-decoration: none; color: #000; flex-wrap: wrap; }
+.skupina-noga__logos { display: flex; align-items: center; gap: .8vw; }
+.skupina-noga__logos img { height: clamp(20px, 1.6vw, 80px); width: auto; }
+.skupina-noga__logos img + i + img { height: clamp(32px, 2.6vw, 120px); }
+.skupina-noga__logos i { font-style: normal; color: #0033E7; font-weight: 700; }
+.skupina-noga__txt { font-size: clamp(10px, .8vw, 60px); color: #525252; flex: 1; min-width: 220px; }
+.skupina-noga__go { font-size: clamp(10px, .8vw, 60px); font-weight: 600; color: #0033E7; white-space: nowrap; }
+.skupina-noga__in:hover .skupina-noga__go { text-decoration: underline; }
+@media (max-width: 760px) { .skupina-noga__in { padding: 4vw 7vw; gap: 3vw; } }
+
+.skupina .gumb a, .skupina-pas .gumb a { text-decoration: none; }
+.skupina .gumb a .vec, .skupina-pas .gumb a .vec { color: #000; font-size: clamp(12px, .83vw, 50px); transition: color .3s; }
+.skupina .gumb a:hover .vec, .skupina .gumb a:first-child:hover ~ a .vec, .skupina-pas .gumb a:hover .vec, .skupina-pas .gumb a:first-child:hover ~ a .vec { color: #0033E7; }
+
+/* ---------- Glava: dva logotipa (BTINOX | BTS), kot na strani BTS ---------- */
+.logo.logo--skupina {
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.1vw;
+}
+.logo.logo--skupina > a:first-child { display: block; width: 8.5vw; }
+.logo.logo--skupina > a:first-child img { display: block; width: 100%; height: auto; }
+.logo-crta {
+  width: 1px;
+  height: 2.2vw;
+  background: rgba(255, 255, 255, .55);
+  transition: background-color .3s ease;
+}
+.logo-bts { display: block; line-height: 0; }
+.logo-bts img {
+  display: block;
+  height: 2.6vw;
+  width: auto;
+  transition: opacity .2s ease;
+}
+/* kot logotip BTINOX: bela različica na prosojni glavi, barvna na beli glavi */
+.logo-bts__c { display: none !important; }
+.glava.scroll .logo-bts__w { display: none !important; }
+.glava.scroll .logo-bts__c { display: block !important; }
+.logo-bts:hover img { opacity: .75; }
+.glava.scroll .logo-crta { background: rgba(0, 0, 0, .25); }
+
+@media (max-width: 930px) {
+  .logo.logo--skupina > a:first-child { width: 12.75vw; }
+  .logo.logo--skupina { gap: 2vw; }
+  .logo-crta { height: 3.3vw; }
+  .logo-bts img { height: 3.9vw; }
+}
+@media (max-width: 600px) {
+  .logo.logo--skupina > a:first-child { width: 17vw; }
+  .logo.logo--skupina { gap: 3vw; }
+  .logo-crta { height: 4.4vw; }
+  .logo-bts img { height: 5.2vw; }
+}
+@media (max-width: 430px) {
+  .logo.logo--skupina > a:first-child { width: 21.25vw; }
+  .logo.logo--skupina { gap: 3.4vw; }
+  .logo-crta { height: 5.4vw; }
+  .logo-bts img { height: 6.45vw; }
+}
+
+/* ---------- Diagram: BTINOX (ustanovitelj) → BTS Engineering ---------- */
+.skupina-vez { display: flex; align-items: stretch; justify-content: center; gap: 0; margin: 0 15vw 4vw; }
+.skupina-vez__kartica {
+  flex: 1 1 0; max-width: 26vw; background: #f2f1f8; padding: 2.2vw 2.4vw 2vw;
+  display: flex; flex-direction: column; align-items: flex-start; border-top: 3px solid #c9c8d6;
+}
+.skupina-vez__kartica img { height: clamp(26px, 2.4vw, 110px); width: auto; margin-bottom: 1.6vw; }
+.skupina-vez__kartica--bts { background: #0033E7; border-top-color: #0033E7; color: #fff; }
+.skupina-vez__kartica--bts img { height: clamp(34px, 3vw, 140px); margin: 0 0 1.4vw; filter: brightness(0) invert(1); }
+.skupina-vez__vloga { font-size: clamp(11px, .75vw, 40px); font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #0033E7; padding-bottom: .5vw; }
+.skupina-vez__kartica--bts .skupina-vez__vloga { color: #fff; opacity: .8; }
+.skupina-vez__opis { font-size: clamp(14px, 1.25vw, 80px); font-weight: 700; line-height: 1.3; color: inherit; }
+.skupina-vez__puscica { flex: 0 0 auto; width: 9vw; min-width: 70px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6vw; padding: 0 1vw; }
+.skupina-vez__puscica span { font-size: clamp(10px, .75vw, 40px); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #0033E7; white-space: nowrap; }
+.skupina-vez__puscica i { position: relative; display: block; width: 100%; height: 2px; background: #0033E7; }
+.skupina-vez__puscica i::after { content: ""; position: absolute; right: -1px; top: 50%; width: 10px; height: 10px; border-top: 2px solid #0033E7; border-right: 2px solid #0033E7; transform: translateY(-50%) rotate(45deg); }
+
+/* ---------- Pas pred nogo na podstraneh ---------- */
+.skupina-pas { display: flex; align-items: center; gap: 4vw; padding: 5vw 15vw; background: #fff; border-top: 1px solid #e4e3ee; }
+.skupina-pas__besedilo { flex: 1 1 0; }
+.skupina-pas h2 { font-size: clamp(20px, 2.2vw, 120px); font-weight: 800; padding-bottom: 1vw; }
+.skupina-pas__besedilo > p:not(.skupina-tag) { font-size: clamp(12px, 1vw, 100px); line-height: 1.7; font-weight: 100; color: #000; max-width: 40em; }
+.skupina-pas .gumb { padding-top: 1.8vw; }
+.skupina-pas .gumb button { cursor: pointer; }
+.skupina-pas .skupina-vez { flex: 1.3 1 0; margin: 0; }
+.skupina-pas .skupina-vez__kartica { max-width: none; }
+
+/* ---------- Značka v uvodni sliki domače strani ---------- */
+.skupina-znacka {
+  position: absolute; z-index: 12; left: 5vw; bottom: 3.2vw;
+  display: flex; align-items: stretch;
+  color: #fff; text-decoration: none;
+  background: rgba(8, 12, 28, .62);
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-left: 3px solid #0033E7;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .28);
+  transition: background-color .35s ease, transform .35s ease;
+}
+.skupina-znacka__logo {
+  display: grid; place-items: center; flex: none;
+  padding: 1.1vw 1.4vw; border-right: 1px solid rgba(255, 255, 255, .14);
+}
+.skupina-znacka__logo img { height: clamp(34px, 3.2vw, 140px); width: auto; filter: brightness(0) invert(1); }
+.skupina-znacka__txt { display: flex; flex-direction: column; justify-content: center; gap: .25vw; padding: 1vw 1.6vw; }
+.skupina-znacka__tag { font-size: clamp(9px, .62vw, 32px); font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #8fa6ff; }
+.skupina-znacka__ime { font-size: clamp(15px, 1.35vw, 70px); font-weight: 800; line-height: 1.15; }
+.skupina-znacka__sub { font-size: clamp(11px, .8vw, 40px); font-weight: 300; line-height: 1.35; color: rgba(255, 255, 255, .82); }
+.skupina-znacka__go { display: grid; place-items: center; flex: none; padding: 0 1.4vw 0 .2vw; }
+.skupina-znacka__go i {
+  position: relative; display: block;
+  width: clamp(30px, 2.2vw, 100px); height: clamp(30px, 2.2vw, 100px);
+  border-radius: 50%; background: #0033E7; transition: transform .35s ease, background-color .35s ease;
+}
+.skupina-znacka__go i::before {               /* puščica → */
+  content: ""; position: absolute; left: 50%; top: 50%;
+  width: 28%; height: 28%; border-top: 2px solid #fff; border-right: 2px solid #fff;
+  transform: translate(-65%, -50%) rotate(45deg);
+}
+.skupina-znacka:hover { background: rgba(8, 12, 28, .78); transform: translateY(-3px); }
+.skupina-znacka:hover .skupina-znacka__go i { transform: translateX(4px); background: #1f4dff; }
+.skupina-znacka:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .skupina-vez { margin: 0 7vw 8vw; flex-direction: column; align-items: stretch; }
+  .skupina-vez__kartica { max-width: none; padding: 6vw; }
+  .skupina-vez__kartica img { margin-bottom: 4vw; }
+  .skupina-vez__kartica--bts img { margin: 0 0 3vw; }
+  .skupina-vez__vloga { padding-bottom: 1.5vw; }
+  .skupina-vez__puscica { width: auto; flex-direction: row; padding: 4vw 0; gap: 3vw; }
+  .skupina-vez__puscica i { width: 2px; height: 34px; }
+  .skupina-vez__puscica i::after { right: auto; left: 50%; top: auto; bottom: -1px; transform: translateX(-50%) rotate(135deg); }
+  .skupina-pas { flex-direction: column; align-items: stretch; padding: 12vw 7vw; gap: 8vw; }
+  .skupina-pas .gumb { padding-top: 5vw; }
+  .skupina-znacka { left: 4vw; right: 4vw; bottom: 60px; }
+  .skupina-znacka__logo { padding: 10px 12px; }
+  .skupina-znacka__txt { padding: 10px 12px; gap: 2px; min-width: 0; flex: 1; }
+  .skupina-znacka__go { padding: 0 12px 0 0; }
+}
+
+/* gumb »+« v pasu na podstraneh (podstrani nimajo stila .gumb iz style.css) */
+.skupina-pas .gumb { display: flex; align-items: center; gap: 1rem; }
+.skupina-pas .gumb a:first-child { line-height: 0; }
+.skupina-pas .gumb button {
+  width: clamp(28px, 2vw, 90px); height: clamp(28px, 2vw, 90px);
+  border-radius: 50%; border: none; background: #0033E7; color: #fff;
+  display: grid; place-items: center; padding: 0;
+}
+.skupina-pas .gumb button p { font-size: clamp(16px, 1.3vw, 60px); line-height: 1; margin: 0; }
+.skupina-pas .gumb .vec { margin: 0; }
+
+/* ---------- Izdelki BTS (ograje, vrata, …) — v slogu razdelkov BTINOX (.storitve):
+   naslov 800, siv tanek opis #6b6b6b, tanke sive navpične črte #adacac, okrogel modri gumb »+« ---------- */
+.skupina-izdelki { background: #fff; padding: 4vw 5vw 4vw; }
+.skupina-izdelki__glava { padding: 0 2vw 3vw; max-width: 60vw; }
+.skupina-izdelki__logo { display: block; height: clamp(44px, 4.2vw, 200px); width: auto; margin-bottom: 1.5vw; }
+.skupina-izdelki h2 { font-size: clamp(14px, 2.5vw, 120px); font-weight: 800; padding-bottom: 1vw; }
+.skupina-izdelki__lead { font-size: clamp(12px, 1vw, 120px); color: #6b6b6b; font-weight: 100; }
+
+.izdelki-mreza { display: grid; grid-template-columns: repeat(4, 1fr); row-gap: 2.5vw; }
+.izdelek { display: block; padding: .3vw 2.5vw .3vw 2vw; border-left: 1px solid #adacac; color: #000; text-decoration: none; }
+.izdelek:nth-child(4n + 1) { border-left-color: transparent; }
+.izdelek h3 { font-size: clamp(14px, 1.4vw, 90px); font-weight: 800; padding-bottom: .7vw; transition: color .3s; }
+.izdelek p { font-size: clamp(12px, .9vw, 100px); color: #6b6b6b; font-weight: 100; line-height: 1.6; }
+a.izdelek:hover h3 { color: #0033E7; }
+.izdelki-gumb { padding-top: 3vw; }
+
+/* gumb »+« (podstrani nimajo stila .gumb iz style.css) */
+.izdelki-gumb { display: flex; align-items: center; gap: 1rem; padding-left: 2vw; }
+.izdelki-gumb a { text-decoration: none; }
+.izdelki-gumb a:first-child { line-height: 0; }
+.izdelki-gumb button {
+  width: clamp(28px, 2vw, 90px); height: clamp(28px, 2vw, 90px); border-radius: 50%; border: none;
+  background: #0033E7; color: #fff; display: grid; place-items: center; padding: 0; cursor: pointer;
+}
+.izdelki-gumb button p { font-size: clamp(16px, 1.3vw, 60px); line-height: 1; margin: 0; }
+.izdelki-gumb .vec { margin: 0; color: #000; font-size: clamp(12px, .83vw, 50px); transition: color .3s; }
+.izdelki-gumb a:hover .vec, .izdelki-gumb a:first-child:hover ~ a .vec { color: #0033E7; }
+
+/* na podstraneh: mreža pod besedilom in diagramom v pasu */
+.skupina-pas { flex-wrap: wrap; }
+.skupina-pas .izdelki-mreza { flex: 1 1 100%; margin-top: 2vw; }
+.skupina-pas .izdelki-mreza .izdelek:nth-child(4n + 1) { padding-left: 0; }
+.skupina-pas .izdelki-gumb { flex: 1 1 100%; padding: 0; margin-top: -1vw; }
+
+@media (max-width: 1100px) {
+  .izdelki-mreza { grid-template-columns: repeat(2, 1fr); row-gap: 4vw; }
+  .izdelek:nth-child(4n + 1) { border-left-color: #adacac; }
+  .izdelek:nth-child(2n + 1) { border-left-color: transparent; }
+  .skupina-izdelki__glava { max-width: none; }
+}
+@media (max-width: 760px) {
+  .skupina-izdelki { padding: 12vw 7vw 10vw; }
+  .skupina-izdelki__glava { padding: 0 0 7vw; }
+  .skupina-izdelki__logo { margin-bottom: 4vw; }
+  .skupina-izdelki h2 { font-size: 22px; padding-bottom: 3vw; }
+  .izdelki-mreza { grid-template-columns: 1fr; row-gap: 0; }
+  .izdelek, .izdelek:nth-child(n) { border-left: 0; border-top: 1px solid #dcdbe6; padding: 4.5vw 0; }
+  .izdelek h3 { padding-bottom: 1.5vw; }
+  .izdelki-gumb { padding: 6vw 0 0; }
+  .skupina-pas .izdelki-gumb { margin-top: 0; }
+}
+
+/* ---------- Barvna različica: nežno modrikasto ozadje + modri poudarki ---------- */
+.skupina-izdelki { background: #fff; }
+.skupina-izdelki__logo { filter: none; }   /* barvni logotip BTS */
+.izdelki-blok .izdelek { border-left-color: #c9cee6; }
+.izdelki-blok .izdelek:nth-child(4n + 1) { border-left-color: transparent; }
+.izdelki-blok .izdelek h3::before { content: ""; display: block; width: 24px; height: 3px; background: #0033E7; margin-bottom: .9vw; }
+.izdelki-blok .izdelek p { color: #5f6273; }
+
+/* podstrani: mreža v nežno modrikasti plošči pod besedilom pasu */
+.skupina-pas .izdelki-blok { flex: 1 1 100%; background: #fff; padding: 2vw 0 0; margin-top: 1vw; }
+.skupina-pas .izdelki-blok .izdelki-mreza { margin-top: 0; }
+.skupina-pas .izdelki-blok .izdelek:nth-child(4n + 1) { padding-left: 0; }
+.skupina-pas .izdelki-blok .izdelki-gumb { margin-top: 0; padding-top: 2.5vw; }
+
+@media (max-width: 1100px) {
+  .izdelki-blok .izdelek:nth-child(4n + 1) { border-left-color: #c9cee6; }
+  .izdelki-blok .izdelek:nth-child(2n + 1) { border-left-color: transparent; }
+}
+@media (max-width: 760px) {
+  .izdelki-blok .izdelek, .izdelki-blok .izdelek:nth-child(n) { border-left: 0; border-top: 1px solid #d6dbef; }
+  .izdelki-blok .izdelek h3::before { margin-bottom: 10px; }
+  .skupina-pas .izdelki-blok { padding: 0; margin: 0; }
+  .skupina-pas .izdelki-blok .izdelki-gumb { padding-top: 6vw; }
+}
