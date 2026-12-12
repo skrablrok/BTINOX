@@ -1,0 +1,9 @@
+background-image: 
+          linear-gradient(rgb(62, 118, 221), rgba(62, 118, 221, 0.427)),
+          url('slike/slika_glava1.png'),
+          url('slike/skid.png'),
+          linear-gradient(rgba(62, 118, 221), rgba(62, 118, 221, 0.427)),
+          url('slike/slika_glava2.png');
+          background-position:  left center, left center, center center, right center, right center;
+          background-size: 30% 100%, 30% 100%, 40% 100%, 30% 100%, 30% 100%;
+          background-repeat: no-repeat;"

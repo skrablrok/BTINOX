@@ -19,7 +19,7 @@
    ===================================================================== */
 window.SKUPINA = {
 
-  btsUrl: 'https://skrablrok.github.io/bts/',   // zamenjaj z domeno BTS, ko bo objavljena
+  btsUrl: 'https://www.btinzeniring.si/',
   btsLang: { sl: '', en: 'en/', de: 'en/' },
 
   logos: {
